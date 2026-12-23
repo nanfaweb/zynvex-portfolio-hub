@@ -32,8 +32,8 @@ export const timeline: TimelineEntry[] = [
   },
   {
     date: "Apr 2026",
-    title: "Carobar & Campfire",
-    detail: "A RAG-powered used-car search for Pakistan, and a social app with an AI companion.",
+    title: "Carobar",
+    detail: "A RAG-powered used-car search for Pakistan.",
   },
   {
     date: "Feb 2026",

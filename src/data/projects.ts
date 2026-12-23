@@ -39,24 +39,6 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    slug: "campfire",
-    title: "Campfire",
-    tagline: "A cozy social feed with an AI companion.",
-    description:
-      "A social app with a feed, messaging, saved posts and notifications, plus Marshmallow, a Gemini-powered companion that pulls in personal context through a local RAG ingestion service.",
-    year: 2026,
-    status: "In progress",
-    tags: ["Full stack", "AI"],
-    stack: ["Next.js", "Supabase", "Gemini", "FastAPI", "Chroma"],
-    highlights: [
-      "Supabase auth with protected routes",
-      "Vector search for personalised AI replies",
-      "Local ingestion service built with FastAPI and LangChain",
-    ],
-    repo: "https://github.com/nanfaweb/Campfire",
-    featured: true,
-  },
-  {
     slug: "cinefast",
     title: "CineFAST",
     tagline: "Movie booking on Android, built to feel premium.",
@@ -72,6 +54,7 @@ export const projects: Project[] = [
       "Material motion throughout",
     ],
     repo: "https://github.com/nanfaweb/CineFAST",
+    featured: true,
   },
   {
     slug: "redna",
